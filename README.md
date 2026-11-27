@@ -9,7 +9,7 @@
 
 ## Sobre mim
 
-Desenvolvedor Full-Stack com mais de 4 anos de experiência em **Laravel e Vue.js**, atuando em sistemas web de gestão (comercial, financeiro e produção). Também trabalho com React, Node.js, TypeScript e MySQL e com **engenharia de IA aplicada**: assistentes com RAG, LLM (Gemini) e APIs em Python, com avaliação automatizada de qualidade. Gosto de transformar regras de negócio complexas em telas simples e em código fácil de manter.
+Desenvolvedor Full-Stack com mais de 4 anos de experiência em **Laravel e Vue.js**, atuando em sistemas web de gestão (comercial, financeiro e produção). Também trabalho com React, Node.js, TypeScript e MySQL. Em projetos pessoais de estudo, desenvolvo **IA aplicada**: assistentes com RAG e LLM (Gemini), agentes com confirmação humana, APIs em Python e avaliação automatizada da qualidade e da segurança da IA. Inglês intermediário. Gosto de transformar regras de negócio complexas em telas simples e em código fácil de manter.
 
 ## Stack
 
@@ -21,19 +21,19 @@ Desenvolvedor Full-Stack com mais de 4 anos de experiência em **Laravel e Vue.j
 
 ![React](https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,python,fastapi,html,css)
 
-**IA aplicada:** RAG, busca híbrida (TF-IDF + embeddings), LLM (Gemini), prompts com plano B e controle de custo/cache, avaliação automatizada (golden set).
+**IA aplicada (projetos pessoais):** RAG com busca híbrida (TF-IDF + embeddings), LLM (Gemini) com plano B e controle de custo/cache, agentes com confirmação humana, multiagentes, guardrails, avaliação automatizada (golden set, LLM-as-judge, teste de mutação) e observabilidade de custo, tokens e latência.
 
-**Ferramentas e práticas:** Git, APIs REST, Inertia.js, Pinia, testes automatizados (Vitest), CI/CD (GitHub Actions), deploy (Render), filas e processamento em segundo plano, integração com serviços externos, relatórios em PDF e Excel.
+**Ferramentas e práticas:** Git, APIs REST, Inertia.js, Pinia, testes automatizados (Vitest, pytest, PHPUnit), CI/CD (GitHub Actions), deploy (Render), filas e processamento em segundo plano, integração com serviços externos, relatórios em PDF e Excel.
 
 ## Experiência
 
-- **Desenvolvedor Pleno · Proconph** (home office) · Jul/2023 – atual: sistemas web de gestão com Laravel e Vue.js, do banco de dados à interface.
+- **Desenvolvedor Pleno · Proconph** (home office) · Jul/2023 – atual: sistemas web de gestão (comercial, financeiro, produção e qualidade) com Laravel e Vue.js, do banco de dados à interface. Reduzi a listagem de relatórios de 8 s para 1,2 s e resolvi timeout em listagem com mais de 50 mil produtos; exportações e impressões em fila, em segundo plano, que não travam mais o sistema; integração de emissão de NF-e com bloqueio de nota duplicada; escopo de dados por hierarquia (cada usuário só vê o que foi liberado); componentes reutilizáveis e migração de módulos legados.
 - **Desenvolvedor Júnior · Nobeta Ads** (home office) · Jan/2022 – Abr/2023: desenvolvimento e manutenção de sites com PHP, Laravel e React.
 
 ## Projetos em destaque
 
 ### 🔆 Lume Locações
-Sistema de orçamentos de locação (financeiro, dashboard, produtos, clientes e permissões) com **assistente de IA integrado**: responde dúvidas por RAG, usa LLM (Gemini) só para reescrever a resposta, com plano B quando o modelo falha, cache e controle de custo. Consulta, cadastra e exclui pelo chat com confirmação. Qualidade medida por 75 casos de teste automáticos (96% de acerto), rodando no CI. Laravel, React, TypeScript, Python (FastAPI), Gemini, GitHub Actions.
+Sistema de orçamentos de locação (financeiro, dashboard, produtos, clientes e permissões) com **assistente de IA integrado**: responde dúvidas por RAG, usa LLM (Gemini) só para reescrever a resposta, com plano B quando o modelo falha, cache e controle de custo. Consulta, cadastra e exclui pelo chat com confirmação. Qualidade medida por 75 casos de teste automáticos (96% de acerto) no CI, mais teste de mutação e 1.523 perguntas geradas do esquema. A IA aprende com o uso, com segurança: perguntas sem resposta viram consultas propostas por 3 agentes (analista, construtor e testador) e só entram com a aprovação de uma pessoa; a IA nunca altera dados. Laravel, React, TypeScript, Python (FastAPI), Gemini, GitHub Actions.
 
 - 🔗 **[Demo online](https://matheusgomesrocha.github.io/lume-locacoes-repo/)**
 - 💻 **[Versão completa](https://github.com/MatheusGomesRocha/lume-locacoes)** · 🧩 **[Código da demo](https://github.com/MatheusGomesRocha/lume-locacoes-repo)**
